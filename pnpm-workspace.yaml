@@ -12,6 +12,8 @@ onlyBuiltDependencies:
 # auf die Promise-API von glob 14 angepasst.
 overrides:
   glob@<14.0.6: ^14.0.6
+  minimatch@>=7.0.0 <11.0.10: ^11.0.10
+  semver@>=7.0.0 <7.8.6: ^7.8.6
 patchedDependencies:
   '@electron/asar@3.4.1': patches/@electron__asar@3.4.1.patch
   rimraf@2.6.3: patches/rimraf@2.6.3.patch
