@@ -6,6 +6,14 @@ onlyBuiltDependencies:
   - electron
   - esbuild
 
+# Sicherheitsfix GHSA-c6wh-w8c3-cv3g / GHSA-qxr8-q827-836c: glob <=14.0.5 ist
+# verwundbar. @electron/asar@3.4.1 (gepinnt von app-builder-lib) und rimraf@2.6.3
+# (über temp) hängen noch an glob 7; deren Callback-Aufrufe sind unter patches/
+# auf die Promise-API von glob 14 angepasst.
 overrides:
+  glob@<14.0.6: ^14.0.6
   minimatch@>=7.0.0 <11.0.10: ^11.0.10
   semver@>=7.0.0 <7.8.6: ^7.8.6
+patchedDependencies:
+  '@electron/asar@3.4.1': patches/@electron__asar@3.4.1.patch
+  rimraf@2.6.3: patches/rimraf@2.6.3.patch
