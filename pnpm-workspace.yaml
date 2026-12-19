@@ -14,6 +14,7 @@ overrides:
   glob@<14.0.6: ^14.0.6
   minimatch@>=7.0.0 <11.0.10: ^11.0.10
   semver@>=7.0.0 <7.8.6: ^7.8.6
+  tar@<8.0.2: ^8.0.2
 patchedDependencies:
   '@electron/asar@3.4.1': patches/@electron__asar@3.4.1.patch
   rimraf@2.6.3: patches/rimraf@2.6.3.patch
