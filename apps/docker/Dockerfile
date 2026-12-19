@@ -8,6 +8,7 @@ WORKDIR /src
 RUN corepack enable
 
 COPY package.json pnpm-lock.yaml pnpm-workspace.yaml .npmrc ./
+COPY patches ./patches
 COPY packages/core/package.json packages/core/
 COPY packages/server/package.json packages/server/
 COPY packages/ui/package.json packages/ui/
